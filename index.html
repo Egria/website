@@ -700,6 +700,15 @@ html{color-scheme:light;background:#fff}body{margin:0;background:#fff}
 #bwb-brand-demo .sc-globe-tooltip[data-place]{pointer-events:auto;cursor:pointer}
 #bwb-brand-demo .sc-globe-tooltip:focus-visible{outline:2px solid #849c72;outline-offset:2px}
 
+
+    #bwb-brand-demo .sc-publications-list{list-style:none;margin:2rem 0 0;padding:0}
+    #bwb-brand-demo .sc-publications-list li{display:grid;grid-template-columns:8rem 1fr;gap:.5rem 1.5rem;padding:1.25rem 0;border-top:1px solid var(--sc-line)}
+    #bwb-brand-demo .sc-publications-list time{font-size:.9rem;color:var(--sc-green)}
+    #bwb-brand-demo .sc-publications-list h2{font:600 1.15rem/1.4 'Manrope',sans-serif;margin:0 0 .4rem}
+    #bwb-brand-demo .sc-publications-list h2 a:hover,#bwb-brand-demo .sc-publications-list h2 a:focus-visible{text-decoration:underline}
+    #bwb-brand-demo .sc-publications-list p{font-size:1rem;line-height:1.5}
+    #bwb-brand-demo .sc-publications-list .sc-venue{font-size:.9rem;margin-top:.25rem;color:var(--sc-green)}
+    @media(max-width:640px){#bwb-brand-demo .sc-publications-list li{grid-template-columns:1fr}}
 </style></head><body>
 <div id="bwb-brand-demo">
   <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute">
@@ -773,6 +782,7 @@ html{color-scheme:light;background:#fff}body{margin:0;background:#fff}
     <nav class="sc-nav" aria-label="Main navigation">
       <button class="cursor-interaction" data-page="home" aria-pressed="true">Home</button>
       <button class="cursor-interaction" data-page="research" aria-pressed="false">Research</button>
+      <button class="cursor-interaction" data-page="publications" aria-pressed="false">Publications</button>
       <button class="cursor-interaction" data-page="play" aria-pressed="false">Playground</button>
       <button class="cursor-interaction" data-page="personal" aria-pressed="false">Personal</button>
       <button class="cursor-interaction" data-page="about" aria-pressed="false">About</button>
@@ -1386,7 +1396,37 @@ html{color-scheme:light;background:#fff}body{margin:0;background:#fff}
   </section>
   <button class="sc-back cursor-interaction" data-page="home">← Back to the little corner</button>
 </section>
-<section class="sc-page" data-view="play" aria-label="Playground" hidden="">
+<section class="sc-page" data-view="publications" aria-labelledby="publications-heading" hidden>
+      <h1 id="publications-heading">Publications</h1>
+      <ol class="sc-publications-list">
+        <li>
+          <time datetime="2026-12-06">Dec 6, 2026</time>
+          <div><h2><a class="cursor-interaction" href="https://doi.org/10.1002/advs.79167">PalmaClust: A Graph‐Fusion Framework Leveraging the Palma Ratio for Robust Ultra‐Rare Cell Type Detection in scRNA‐seq Data</a></h2>
+            <p><strong>Xingzhi Niu</strong>, Jieqiong Wang, Shibiao Wan</p><p class="sc-venue">Advanced Science</p></div>
+        </li>
+        <li>
+          <time datetime="2026-09-01">Sep 1, 2026</time>
+          <div><h2><a class="cursor-interaction" href="https://doi.org/10.64898/2026.08.27.747587">Tumor γδ T-cell abundance is associated with favorable cancer treatment outcomes</a></h2>
+            <p><strong>Xingzhi Niu</strong>, Deepali Kundnani, Mikaela Dicome, Luis Tafoya, Li Song, Murad Mamedov, X. Shirley Liu, Avinash D. Sahu</p><p class="sc-venue">bioRxiv · Preprint</p></div>
+        </li>
+        <li>
+          <time datetime="2020-10">Oct 2020</time>
+          <div><h2><a class="cursor-interaction" href="https://doi.org/10.1109/SERVICES48979.2020.00058">Reproducing Scientific Experiment with Cloud DevOps</a></h2>
+            <p>Feng Zhao, <strong>Xingzhi Niu</strong>, Shao-Lun Huang, Lin Zhang</p><p class="sc-venue">2020 IEEE World Congress on Services (SERVICES)</p></div>
+        </li>
+        <li>
+          <time datetime="2020-10-03">Oct 3, 2020</time>
+          <div><h2><a class="cursor-interaction" href="https://www.biorxiv.org/content/10.1101/576199v2">Accessible and interactive RNA sequencing analysis using serverless computing</a></h2>
+            <p>Ling-Hong Hung, <strong>Xingzhi Niu</strong>, Wes Lloyd, Ka Yee Yeung</p><p class="sc-venue">bioRxiv · Preprint, version 2</p></div>
+        </li>
+        <li>
+          <time datetime="2019-09-04">Sep 4, 2019</time>
+          <div><h2><a class="cursor-interaction" href="https://doi.org/10.1145/3307339.3343465">Leveraging Serverless Computing to Improve Performance for Sequence Comparison</a></h2>
+            <p><strong>Xingzhi Niu</strong>, Dimitar Kumanov, Ling-Hong Hung, Wes Lloyd, Ka Yee Yeung</p><p class="sc-venue">10th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics (ACM BCB)</p></div>
+        </li>
+      </ol>
+    </section>
+    <section class="sc-page" data-view="play" aria-label="Playground" hidden="">
       <div class="sc-kicker"><span class="sc-seed"></span>Playground</div><h1>A little room to imagine.</h1><p class="sc-page-intro">Stories, systems, and worlds to explore. A home for the creative projects alongside the research.</p>
       <details class="sc-entry" open><summary class="cursor-interaction"><small>STORY</small>Fruit Candy Dream</summary><p>A visual novel project exploring intersecting worlds, memory, relationships, and the choices that shape a life.</p><div class="sc-tagrow"><span>Visual novel</span><span>Narrative design</span><span>In progress</span></div></details>
       <details class="sc-entry"><summary class="cursor-interaction"><small>GAME</small>3X-Project</summary><p>A character-driven tactical game project. Turn-based strategy, growing relationships, and stories told both on and between the battlefields.</p><div class="sc-tagrow"><span>Tactics</span><span>Worldbuilding</span><span>Game systems</span></div></details>
@@ -1779,7 +1819,7 @@ html{color-scheme:light;background:#fff}body{margin:0;background:#fff}
         navigate(name,projectId);
       }));
       const restoreRoute=()=>{
-        const route=/^#(home|research|play|about|personal)(?:-(hiv-bcr|llm|gamma|palma|phialbcr|dna|bwb|serverless|j\d{2}))?$/.exec(location.hash);
+        const route=/^#(home|research|publications|play|about|personal)(?:-(hiv-bcr|llm|gamma|palma|phialbcr|dna|bwb|serverless|j\d{2}))?$/.exec(location.hash);
         navigate(route?route[1]:'home',route&&route[1]==='research'?route[2]:null,{updateUrl:false,scroll:false});
       };
       window.addEventListener('popstate',restoreRoute);
